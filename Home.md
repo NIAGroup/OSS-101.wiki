@@ -11,3 +11,8 @@ Use any source-code editor you are comfortable with. Some popular options are:
 
 #### Git
 Download [git](https://git-scm.com/downloads) and configure for your [first use](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup).
+
+A [cheat sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf) with useful git commands.
+
+#### Self-assessment
+[Quiz!](https://www.geeksforgeeks.org/c-language-2-gq/advanced-pointer-c-gq/)
