@@ -16,3 +16,7 @@ A [cheat sheet](https://github.github.com/training-kit/downloads/github-git-chea
 
 #### Self-assessment
 [Quiz!](https://www.geeksforgeeks.org/c-language-2-gq/advanced-pointer-c-gq/)
+
+### Week 2
+[Pointer arithmetic](https://courses.washington.edu/css342/zander/css332/pointerarith.html)
+[Inspecting changes with diffs](https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/diffs)
