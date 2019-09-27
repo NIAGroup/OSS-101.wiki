@@ -21,3 +21,6 @@ A [cheat sheet](https://github.github.com/training-kit/downloads/github-git-chea
 [Pointer arithmetic](https://courses.washington.edu/css342/zander/css332/pointerarith.html)
 
 [Inspecting changes with diffs](https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/diffs)
+
+### Week 3
+[Function pointers](https://cs.nyu.edu/courses/spring12/CSCI-GA.3033-014/Assignment1/function_pointers.html)
