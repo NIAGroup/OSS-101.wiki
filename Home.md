@@ -24,3 +24,6 @@ A [cheat sheet](https://github.github.com/training-kit/downloads/github-git-chea
 
 ### Week 3
 [Function pointers](https://cs.nyu.edu/courses/spring12/CSCI-GA.3033-014/Assignment1/function_pointers.html)
+
+### Project
+[Simple memory allocator](https://sites.cs.ucsb.edu/~rich/class/cs170/labs/lab1.malloc/)
